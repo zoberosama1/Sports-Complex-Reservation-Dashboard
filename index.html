@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Reservation System</title>
+    <link rel="stylesheet" href="styleSheets/index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar" id="sidebar">
+        <ul>
+          <li><a href="#" id="home-link">Home</a></li>
+          <li class="show-after-login">
+            <a href="profileWallet.html">Profile & wallet</a>
+          </li>
+          <li class="show-after-login">
+            <a href="reservationTimes.html">Reservations & Times</a>
+          </li>
+          <li class="show-after-login">
+            <a id="cart-id" href="cart.html">Cart</a>
+          </li>
+          <li>
+            <a href="aboutUs.html">About Us & feedback</a>
+          </li>
+          <li class="login-logout">
+            <a href="login.html"
+              ><span class="login-logout-link">Login</span></a
+            >
+          </li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+        <h1 id="inline-header">
+          Welcome to the Sport Complex of
+          <span class="big-name">Med,</span>
+          <span class="small-names">Bekim, Zuber, Taha</span>
+        </h1>
+        <section class="activities">
+          <article class="activity">
+            <img src="images/football photo.avif" alt="Football Field" />
+            <h2>Football</h2>
+            <p>
+              Experience the thrill of football by booking our well-maintained
+              field. Available for group matches and solo practice.
+            </p>
+            <a href="reservationTimes.html#football-reserve" class="reserve-btn"
+              >Reserve Now</a
+            >
+          </article>
+
+          <article class="activity">
+            <img src="images/swmingPhoto.jpg" alt="Swimming Pool" />
+            <h2>Swimming</h2>
+            <p>
+              Relax and train in our Olympic-sized swimming pool. Sessions
+              available for all skill levels, including kids and adults.
+            </p>
+            <a href="reservationTimes.html#swimming-reserve" class="reserve-btn"
+              >Reserve Now</a
+            >
+          </article>
+
+          <article class="activity">
+            <img src="images/Tennis photo.jpg" alt="Tennis Court" />
+            <h2>Tennis</h2>
+            <p>
+              Improve your tennis skills on our professional courts. Book
+              private or group sessions for a fun experience.
+            </p>
+            <a href="reservationTimes.html#tennis-reserve" class="reserve-btn"
+              >Reserve Now</a
+            >
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      function toggleSidebar() {
+        const sidebar = document.getElementById("sidebar");
+        sidebar.classList.toggle("active");
+      }
+      // last thing to do is adding the comments to each function
+    </script>
+    <script src="scripts/index.js" type="module"></script>
+  </body>
+</html>

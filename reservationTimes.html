@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Reservation System</title>
+    <link rel="stylesheet" href="styleSheets/reservationTimes.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar" id="sidebar">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="profileWallet.html">Profile & wallet</a></li>
+          <li><a href="#" id="reservation-id">Reservations & Times</a></li>
+          <li>
+            <a id="cart-id" href="cart.html">Cart</a>
+          </li>
+          <li><a href="aboutUs.html">About Us & feedback</a></li>
+          <li class="login-logout">
+            <a href="login.html"
+              ><span class="login-logout-link">Login</span></a
+            >
+          </li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+        <h1 id="inline-header">Reservation Times</h1>
+        <div class="activity note">
+          <p>
+            For every day except Sunday <br /><span
+              >🏊 Swimming Pool Capacity: 40</span
+            >
+          </p>
+        </div>
+
+        <section class="activities">
+          <div class="activity">
+            <div id="choose-date">
+              <h3>choose date</h3>
+            </div>
+          </div>
+          <!-- Football Section -->
+          <section class="activity activity-js" id="football-reserve">
+            <h2>⚽ Football</h2>
+          </section>
+
+          <!-- Swimming Section -->
+          <section class="activity activity-js" id="swimming-reserve">
+            <h2>🏊 Swimming</h2>
+          </section>
+
+          <!-- Tennis Section -->
+          <section class="activity activity-js" id="tennis-reserve">
+            <h2>🎾 Tennis</h2>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="scripts/reservationTimes.js" type="module"></script>
+    <script>
+      function toggleSidebar() {
+        const sidebar = document.getElementById("sidebar");
+        sidebar.classList.toggle("active");
+      }
+    </script>
+    <script type="module" src="scripts/LoginUtility.js"></script>
+  </body>
+</html>

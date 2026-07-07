@@ -1,0 +1,318 @@
+/*
+
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+#inline-header{
+    text-align: center;
+    color: #345a8b;
+    font-weight: bolder;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #1e3a5f;
+    color: white;
+    padding: 20px;
+    height: 100%;
+    transition: width 0.3s;
+    padding-top: 20px;
+    overflow: hidden;
+}
+
+
+
+
+.sidebar ul {
+    list-style: none;
+    padding-top: 20px;
+    position: fixed;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #3b6ea581;
+}
+
+/* Hide sidebar */
+.sidebar.active {
+    width: 50px;
+}
+
+.sidebar.active ul {
+    display: none;
+}
+
+/* Main content */
+.main-content {
+    padding: 20px;
+    padding-left: 50px;
+    width: calc(100% - 250px);
+    background-color: white;
+    min-height: 100vh;
+    transition: margin-left 0.3s ease;
+}
+
+/* Toggle button */
+.toggle-btn {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bolder;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border-radius: 5px;
+    position: fixed;
+}
+
+.toggle-btn:hover {
+    background-color: #3b6ea5;
+}
+
+/* Activities Section */
+.activities {
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.activity {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 500px;
+    text-align: center;
+}
+
+.activity img {
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.activity h2 {
+    margin: 10px 0;
+    color: #1e3a5f;
+}
+
+.activity p {
+    font-size: 14px;
+    color: #333;
+}
+
+.reserve-btn {
+    display: inline-block;
+    background: #1e3a5f;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.reserve-btn:hover {
+    background: #3b6ea5;
+}
+
+/* When sidebar is hidden, content shifts */
+.sidebar.active + .main-content {
+    margin-left: 0;
+    width: 100%;
+}
+
+
+
+
+/* About Page Styling */
+.activity {
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0px 7px 10px rgba(0, 0, 0, 0.1);
+    background: white;
+    margin-bottom: 20px;
+}
+
+
+.activity h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* Capacity for swimming pool */
+.time-slot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #cdc5c57f;
+    font-weight: bolder;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .slot-capacity {
+    font-size: 14px;
+    color: #555;
+    margin-right: 10px;
+  }
+  
+  .add-btn {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background 0.3s;
+  }
+  
+  .add-btn:hover {
+    background-color: #3b6ea5;
+  }
+
+  /* break time style */
+  #break-time {
+    display: flex;
+    justify-content: center;
+    background-color: #e0d29ace;
+    padding: 15px 0;
+    margin: 5px 0;
+    font-weight: bolder;
+    font-size: 1.3rem;
+  }
+  
+/* Note Styling */
+.note {
+    background-color: #fffae6; /* Soft yellow background */
+    border-left: 5px solid #ffcc00; /* Golden highlight on the left */
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Highlight the swimming pool capacity */
+.note span {
+    color: #d9534f; /* Red to grab attention */
+    font-weight: bold;
+    font-size: 18px;
+    white-space: nowrap;
+}
+
+
+
+/* choose date style*/
+#reservation-day {
+    width: 100%;
+    max-width: 250px;
+    padding: 10px;
+    margin-left: 10px;
+    font-size: 16px;
+    border: 2px solid #1e3a5f;
+    border-radius: 8px;
+    background-color: white;
+    color: #1e3a5f;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+#reservation-day:hover {
+    border-color: #3b6ea5;
+}
+
+/* Focus Effect */
+#reservation-day:focus {
+    outline: none;
+    border-color: #3b6ea5;
+    box-shadow: 0px 0px 5px rgba(59, 110, 165, 0.7);
+}
+
+/* Style the dropdown arrow */
+#reservation-day::-ms-expand {
+    display: none;
+}
+#reservation-day {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='18' height='18' fill='%231e3a5f'><path d='M7 10l5 5 5-5z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 18px;
+}
+
+/* Container for the dropdown to center it */
+#choose-date {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+
+#reservation-id{
+    background-color: #3b6ea5;
+}
+
+.currnum{
+    font-style: italic;
+    font-weight: lighter;
+    color: rgb(58, 4, 4);
+}
+
+
+

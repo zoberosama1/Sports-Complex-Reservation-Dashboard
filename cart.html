@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Reservation System</title>
+    <link rel="stylesheet" href="styleSheets/index.css" />
+    <link rel="stylesheet" href="styleSheets/cart.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar" id="sidebar">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="profileWallet.html">Profile & wallet</a></li>
+          <li><a href="reservationTimes.html">Reservations & Times</a></li>
+          <li>
+            <a id="cart-id" href="#">Cart</a>
+          </li>
+          <li><a href="aboutUs.html">About Us & feedback</a></li>
+          <li class="login-logout">
+            <a href="login.html"
+              ><span class="login-logout-link">Login</span></a
+            >
+          </li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+        <h1 id="inline-header">Welcome to the great Med Sport Complex</h1>
+        <section class="activities">
+          <article class="activity">
+            <div class="cart-container">
+              <h1>🛒 Your Reservation Cart</h1>
+
+              <table class="cart-table">
+                <thead>
+                  <tr>
+                    <th>Sport</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody class="cart-table-body-js">
+                  <tr>
+                    <td colspan="4">no reservations have been made</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      function toggleSidebar() {
+        const sidebar = document.getElementById("sidebar");
+        sidebar.classList.toggle("active");
+      }
+    </script>
+
+    <script type="module" src="scripts/cart.js"></script>
+    <script type="module" src="scripts/LoginUtility.js"></script>
+  </body>
+</html>

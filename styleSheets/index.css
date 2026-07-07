@@ -1,0 +1,233 @@
+/*
+
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    margin: 0;
+}
+
+#inline-header{
+    text-align: center;
+    color: #345a8b;
+    font-weight: bolder;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #1e3a5f;
+    color: white;
+    padding: 20px;
+    height: 100%;
+    transition: width 0.3s;
+    padding-top: 20px;
+    overflow: hidden;
+}
+
+
+
+
+.sidebar ul {
+    list-style: none;
+    position: fixed;
+    padding-top: 20px;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #3b6ea581;
+}
+
+.sidebar #home-link {
+    background-color: #3b6ea5;
+}
+
+/* Hide sidebar */
+.sidebar.active {
+    width: 50px;
+}
+
+.sidebar.active ul {
+    display: none;
+}
+
+/* Main content */
+.main-content {
+    padding: 20px;
+    padding-left: 50px;
+    width: calc(100% - 250px);
+    background-color: white;
+    min-height: 100vh;
+    transition: margin-left 0.3s ease;
+}
+
+/* Toggle button */
+.toggle-btn {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bolder;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border-radius: 5px;
+    position: fixed;
+}
+
+.toggle-btn:hover {
+    background-color: #3b6ea5;
+}
+
+/* Activities Section */
+.activities {
+    display: flex;
+    padding-top: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.activity {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.activity img {
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.activity h2 {
+    margin: 10px 0;
+    color: #1e3a5f;
+}
+
+.activity p {
+    font-size: 14px;
+    color: #333;
+}
+
+.reserve-btn, .submit-btn {
+    display: inline-block;
+    background: #1e3a5f;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 10px;
+    width: 60%;
+    transition: background 0.3s;
+}
+
+.reserve-btn:hover, .submit-btn:hover {
+    background: #3b6ea5;
+}
+
+/* When sidebar is hidden, content shifts */
+.sidebar.active + .main-content {
+    margin-left: 0;
+    width: 100%;
+}
+
+
+
+
+/* About Page Styling */
+.activity {
+    background: #f4f4f4;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.activity h2 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.activity p, .activity ul {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.activity ul {
+    list-style: none;
+    padding: 0;
+}
+
+.activity ul li {
+    background: #ecf0f1;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.feedback-form textarea{
+    width: 80%;
+}
+
+
+/* styles of the logo of the sport complex */
+#inline-header {
+    white-space: nowrap;
+}
+
+.big-name {
+    font-size: 3em; /* Make it much bigger */
+    font-weight: bold;
+    color: rgb(174, 163, 6); /* Just to make it stand out even more */
+    text-transform: uppercase;
+    font-style: italic;
+    letter-spacing: 2px; /* Adds a strong presence */
+    font-family: "Blackletter", serif; /* Classic Gothic style */
+    text-shadow: 1px 0px 2px black;
+}
+
+.small-names {
+    font-size:large;
+}
+
+

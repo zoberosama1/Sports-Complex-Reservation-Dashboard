@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Reservation System</title>
+    <link rel="stylesheet" href="styleSheets/index.css" />
+    <style>
+      #about-us-id {
+        background-color: #3b6ea5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar" id="sidebar">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li class="show-after-login">
+            <a href="profileWallet.html">Profile & wallet</a>
+          </li>
+          <li class="show-after-login">
+            <a href="reservationTimes.html">Reservations & Times</a>
+          </li>
+          <li class="show-after-login">
+            <a id="cart-id" href="cart.html">Cart</a>
+          </li>
+          <li><a href="#" id="about-us-id">About Us & feedback</a></li>
+          <li class="login-logout">
+            <a href="login.html"
+              ><span class="login-logout-link">Login</span></a
+            >
+          </li>
+        </ul>
+      </aside>
+
+      <main class="main-content">
+        <button class="toggle-btn" onclick="toggleSidebar()">☰</button>
+        <section class="activities">
+          <article class="activity">
+            <h1>About Our Sports Complex</h1>
+            <h2>Welcome to Our Premier Sports Complex</h2>
+            <p>
+              Our state-of-the-art sports complex offers top-tier facilities for
+              athletes and enthusiasts of all skill levels. Whether you’re here
+              to train, compete, or just enjoy a game with friends, our complex
+              provides the perfect environment for sports lovers.
+            </p>
+            <p>
+              With world-class **football fields, Olympic-sized swimming pools,
+              and professional tennis courts**, we aim to promote **health,
+              teamwork, and an active lifestyle** for everyone.
+            </p>
+
+            <h2>The Benefits of Sports</h2>
+            <ul>
+              <li>
+                <strong>Physical Health:</strong> Regular sports activity
+                improves cardiovascular health, strengthens muscles, and boosts
+                overall fitness.
+              </li>
+              <li>
+                <strong>Mental Well-being:</strong> Playing sports reduces
+                stress, increases focus, and helps maintain a positive mood.
+              </li>
+              <li>
+                <strong>Social Connection:</strong> Team sports foster
+                camaraderie, leadership, and teamwork among players.
+              </li>
+            </ul>
+
+            <h2>Our Mission</h2>
+            <p>
+              We strive to provide a **safe, inclusive, and high-quality sports
+              environment** for people of all ages. Our mission is to make
+              fitness and recreational activities accessible to everyone,
+              ensuring that sports remain an essential part of a balanced
+              lifestyle.
+            </p>
+            <div class="feedback-form">
+              <h2>Leave Your Feedback</h2>
+              <form action="submit_feedback.php" method="POST">
+                <label for="feedback">Your Feedback:</label><br />
+                <textarea
+                  id="feedback"
+                  name="feedback"
+                  rows="4"
+                  cols="50"
+                  placeholder="Type your message here"
+                  required
+                ></textarea
+                ><br /><br />
+                <button class="submit-btn" type="submit">Submit</button>
+              </form>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      function toggleSidebar() {
+        const sidebar = document.getElementById("sidebar");
+        sidebar.classList.toggle("active");
+      }
+    </script>
+    <script type="module" src="scripts/LoginUtility.js"></script>
+    <script type="module" src="scripts/aboutUs.js"></script>
+  </body>
+</html>

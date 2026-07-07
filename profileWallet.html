@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile & Wallet</title>
+    <link rel="stylesheet" href="styleSheets/profileWallet.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar" id="sidebar">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="#" id="profile-id">Profile & wallet</a></li>
+          <li><a href="reservationTimes.html">Reservations & Times</a></li>
+          <li>
+            <a id="cart-id" href="cart.html">Cart</a>
+          </li>
+          <li><a href="aboutUs.html">About Us & feedback</a></li>
+          <li class="login-logout">
+            <a href="login.html"
+              ><span class="login-logout-link">Login</span></a
+            >
+          </li>
+        </ul>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <button class="toggle-btn">☰</button>
+        <div class="main-container">
+          <h1>Profile & Wallet</h1>
+
+          <!-- Profile Picture -->
+          <div class="profile-pic-container">
+            <label for="profile-pic" class="profile-pic-label">
+              <div class="fallback-text" id="fallback-text">Add Photo</div>
+              <img id="profile-image" src="" alt="Profile Picture" />
+              <div class="upload-overlay">Change</div>
+              <input type="file" id="profile-pic" accept="image/*" hidden />
+            </label>
+          </div>
+
+          <!-- User Information -->
+          <div class="user-info">
+            <label>Username</label>
+            <p class="user-name-p"></p>
+
+            <label>Email</label>
+            <p class="user-email-p"></p>
+          </div>
+          <!-- User Balance -->
+          <div class="wallet">
+            <h2>
+              Wallet Balance: <span id="balance"></span>&nbsp;<span
+                id="currency"
+                >&#8378;</span
+              >
+            </h2>
+            <button id="add-deposit-btn">Deposit</button>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      function toggleSidebar() {
+        document.querySelector(".toggle-btn").addEventListener("click", () => {
+          const sidebar = document.getElementById("sidebar");
+          sidebar.classList.toggle("active");
+        });
+      }
+      toggleSidebar();
+    </script>
+
+    <script type="module" src="scripts/profileWallet.js"></script>
+    <script type="module" src="scripts/LoginUtility.js"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System Manager Dashboard</title>
+    <link rel="stylesheet" href="styleSheets/systemManager.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <h1>System Manager Dashboard</h1>
+
+      <!-- Logout Button -->
+      <button id="logout-btn">Logout</button>
+
+      <!-- System Reservations -->
+      <section class="reservations">
+        <h2>System Reservations</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Sport Type</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Reserved By</th>
+            </tr>
+          </thead>
+          <tbody id="reservations-table">
+            <!-- Reservations will be loaded here dynamically -->
+          </tbody>
+        </table>
+      </section>
+
+      <!-- User Feedback -->
+      <section class="feedback">
+        <h2>User Feedback</h2>
+        <ul id="feedback-list">
+          <!-- Feedback will be loaded here dynamically -->
+        </ul>
+      </section>
+    </div>
+
+    <script src="scripts/systemManager.js"></script>
+  </body>
+</html>
